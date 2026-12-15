@@ -6,7 +6,7 @@
 
 <table>
 <tr>
-<td width="36%"><a href="https://github.com/lin2673338327-crypto/business-ops-agent"><img width="320" src="./weekly.png" alt="企业运营周报 Agent界面预览"></a></td>
+<td width="36%"><a href="https://github.com/lin2673338327-crypto/business-ops-agent/blob/main/screenshots/weekly.png"><img width="320" src="https://cdn.jsdelivr.net/gh/lin2673338327-crypto/lin2673338327-crypto@2737e16e3053a8bb581930a0faa9f0179262f2ca/weekly.png" alt="企业运营周报 Agent界面预览"></a></td>
 <td>
 <strong><a href="https://github.com/lin2673338327-crypto/business-ops-agent">企业运营周报 Agent</a></strong><br>
 <strong>怎样避免周报里的数字被模型改写？</strong><br>
@@ -15,7 +15,7 @@
 </td>
 </tr>
 <tr>
-<td width="36%"><a href="https://github.com/lin2673338327-crypto/ai-commerce-studio"><img width="320" src="./workbench.png" alt="AI 商品主图工作台界面预览"></a></td>
+<td width="36%"><a href="https://github.com/lin2673338327-crypto/ai-commerce-studio/blob/main/screenshots/workbench.png"><img width="320" src="https://cdn.jsdelivr.net/gh/lin2673338327-crypto/lin2673338327-crypto@2737e16e3053a8bb581930a0faa9f0179262f2ca/workbench.png" alt="AI 商品主图工作台界面预览"></a></td>
 <td>
 <strong><a href="https://github.com/lin2673338327-crypto/ai-commerce-studio">AI 商品主图工作台</a></strong><br>
 <strong>图已生成，保存失败还要重新付费吗？</strong><br>
@@ -24,7 +24,7 @@
 </td>
 </tr>
 <tr>
-<td width="36%"><a href="https://github.com/lin2673338327-crypto/retail-voice-intelligence"><img width="320" src="./daily.png" alt="连锁门店经营助手界面预览"></a></td>
+<td width="36%"><a href="https://github.com/lin2673338327-crypto/retail-voice-intelligence/blob/main/screenshots/daily.png"><img width="320" src="https://cdn.jsdelivr.net/gh/lin2673338327-crypto/lin2673338327-crypto@2737e16e3053a8bb581930a0faa9f0179262f2ca/daily.png" alt="连锁门店经营助手界面预览"></a></td>
 <td>
 <strong><a href="https://github.com/lin2673338327-crypto/retail-voice-intelligence">连锁门店经营助手</a></strong><br>
 <strong>店长如何核实录音里的事件？</strong><br>
