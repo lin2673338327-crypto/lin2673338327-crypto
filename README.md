@@ -4,11 +4,11 @@
 
 ## 精选作品
 
-| 项目与演示 | 业务问题与处理方式 |
-| :--- | :--- |
-| **[企业运营周报 Agent](https://github.com/lin2673338327-crypto/business-ops-agent)**<br>[界面截图](https://github.com/lin2673338327-crypto/business-ops-agent/blob/main/screenshots/weekly.png)　[查看样例数据](https://github.com/lin2673338327-crypto/business-ops-agent/blob/main/frontend/sample.csv) | **怎样避免周报里的数字被模型改写？**<br>先用脚本计算金额、环比和商品排名，再由模型撰写。归档前核对关键数字，发现不一致就拦截。<br><sub>Python · FastAPI · Excel / CSV</sub> |
-| **[AI 商品主图工作台](https://github.com/lin2673338327-crypto/ai-commerce-studio)**<br>[界面截图](https://github.com/lin2673338327-crypto/ai-commerce-studio/blob/main/screenshots/workbench.png)　[查看恢复测试](https://github.com/lin2673338327-crypto/ai-commerce-studio/blob/main/backend/test_recovery.py) | **图已生成，保存失败还要重新付费吗？**<br>将生成与保存拆成两个步骤。已有临时地址且仍在有效期内时，只重试转存。过期后提示重新生成可能产生费用。<br><sub>Vue 3 · FastAPI · PostgreSQL · MinIO</sub> |
-| **[连锁门店经营助手](https://github.com/lin2673338327-crypto/retail-voice-intelligence)**<br>[界面截图](https://github.com/lin2673338327-crypto/retail-voice-intelligence/blob/main/screenshots/daily.png)　[查看门店概览](https://github.com/lin2673338327-crypto/retail-voice-intelligence/blob/main/screenshots/stores.png) | **店长如何核实录音里的事件？**<br>本地转写后按时间片段回听，人工核对再写入日报。模拟 OA 提交超时后先查回执，减少重复提交。<br><sub>React · TypeScript · SenseVoice</sub> |
+| 项目与演示 | 业务痛点 | 解决方案 |
+| :--- | :--- | :--- |
+| **[企业运营周报 Agent](https://github.com/lin2673338327-crypto/business-ops-agent)**<br>[界面截图](https://github.com/lin2673338327-crypto/business-ops-agent/blob/main/screenshots/weekly.png)　[查看样例数据](https://github.com/lin2673338327-crypto/business-ops-agent/blob/main/frontend/sample.csv) | 运营人员每周要手工汇总销售数据、计算环比，再逐个排查商品销量变化，留给经营分析的时间很少。 | 导入 Excel 或 CSV，按统一口径计算销售额和环比，分析热销商品和表现不佳的商品，生成周报并标出待核实的数据。<br><sub>Python · FastAPI · Excel / CSV</sub> |
+| **[AI 商品主图工作台](https://github.com/lin2673338327-crypto/ai-commerce-studio)**<br>[界面截图](https://github.com/lin2673338327-crypto/ai-commerce-studio/blob/main/screenshots/workbench.png)　[查看恢复测试](https://github.com/lin2673338327-crypto/ai-commerce-studio/blob/main/backend/test_recovery.py) | 商家上新时有商品照片和卖点，却很难把款式、配色和构图要求写成合适的生图提示词。 | 商家上传参考图，用日常语言描述商品和画面要求。工作台优化提示词，批量生成主图，供商家挑选和保存。<br><sub>Vue 3 · FastAPI · PostgreSQL · MinIO</sub> |
+| **[连锁门店经营助手](https://github.com/lin2673338327-crypto/retail-voice-intelligence)**<br>[界面截图](https://github.com/lin2673338327-crypto/retail-voice-intelligence/blob/main/screenshots/daily.png)　[查看门店概览](https://github.com/lin2673338327-crypto/retail-voice-intelligence/blob/main/screenshots/stores.png) | 店长每天要把现场沟通重新整理成日报，总部看到汇报结论后，很难追溯当时的原话。 | 将录音转成带时间标记的文字，按栏目整理日报草稿。店长可回听原声、核对事件后提交，总部可按门店查看待复核事项。<br><sub>React · TypeScript · SenseVoice</sub> |
 
 
 以上为比赛作品的脱敏展示版，使用合成数据或模拟会话。我根据赛题与 AI 协作设计流程、开发原型并补充测试。仓库中说明了本地运行条件和外部服务依赖。
